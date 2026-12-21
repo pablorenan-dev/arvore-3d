@@ -1,14 +1,14 @@
 # arvore-3d
 
-[Português](README.md)
+**[▶ Live demo](https://pablorenan-dev.github.io/arvore-3d/?lang=en)** · [Português](README.md)
 
 A 3D family tree for the browser. Rotate the tree, click an ancestor and read their profile, with their story, photos and sources. A chart view is also available if you prefer columns.
 
 To use it for your own family, replace one file: `familia.json`. If your tree is on FamilySearch, MyHeritage or Ancestry, you can convert its GEDCOM export.
 
-![The tree rotating, a person's profile and the chart view](docs/demo.gif)
+[![The tree rotating, a person's profile and the chart view](docs/demo.gif)](https://pablorenan-dev.github.io/arvore-3d/?lang=en)
 
-> The demo family is made up.
+> The demo family is made up. Click the GIF or [open the demo](https://pablorenan-dev.github.io/arvore-3d/?lang=en) to try the tree.
 
 ## Features
 
