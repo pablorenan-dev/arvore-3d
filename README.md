@@ -1,14 +1,14 @@
 # arvore-3d
 
-[English](README.en.md)
+**[▶ Ver a demonstração](https://pablorenan-dev.github.io/arvore-3d/)** · [English](README.en.md)
 
 Árvore genealógica em 3D para o navegador. Você gira a árvore, clica nos antepassados e vê a ficha de cada um, com história, fotos e fontes. Também tem um fluxograma para quem prefere ver em colunas.
 
 Para usar com a sua família, basta trocar um arquivo: o `familia.json`. Se você já tem a árvore no FamilySearch, no MyHeritage ou no Ancestry, dá para converter o arquivo GEDCOM em `familia.json`.
 
-![A árvore girando, a ficha de uma pessoa e o fluxograma](docs/demo.gif)
+[![A árvore girando, a ficha de uma pessoa e o fluxograma](docs/demo.gif)](https://pablorenan-dev.github.io/arvore-3d/)
 
-> A família da demonstração é inventada.
+> A família da demonstração é inventada. Clique no GIF ou [abra a demonstração](https://pablorenan-dev.github.io/arvore-3d/) para mexer na árvore.
 
 ## O que tem
 
