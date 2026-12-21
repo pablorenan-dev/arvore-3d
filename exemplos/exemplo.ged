@@ -1,0 +1,648 @@
+0 HEAD
+1 SOUR arvore-3d
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+0 @I1@ INDI
+1 NAME Lucas Moreira /Bauer/
+1 SEX M
+1 BIRT
+2 DATE 2001
+2 PLAC Pelotas, Rio Grande do Sul, Brasil
+1 NOTE O ponto de partida da árvore. Tudo acima
+2 CONC  foi montado a partir de documentos da família e de registros de igreja.
+1 FAMC @F1@
+0 @I2@ INDI
+1 NAME Rafael /Bauer/
+1 SEX M
+1 BIRT
+2 DATE 1972
+2 PLAC Pelotas, Rio Grande do Sul, Brasil
+1 NOTE Engenheiro agrônomo em Pelotas. Guardou 
+2 CONC a caixa de documentos que deu início à pesquisa.
+1 FAMC @F2@
+0 @I3@ INDI
+1 NAME Helena /Moreira/
+1 SEX F
+1 BIRT
+2 DATE 1975
+2 PLAC Pelotas, Rio Grande do Sul, Brasil
+1 NOTE Professora de história. Foi ela quem gra
+2 CONC vou as conversas com a avó Samira.
+1 FAMC @F3@
+0 @I4@ INDI
+1 NAME Ernesto /Bauer/
+1 SEX M
+1 BIRT
+2 DATE 1944
+2 PLAC Pelotas, Rio Grande do Sul, Brasil
+1 DEAT
+2 DATE 2015
+1 NOTE Marceneiro, como o pai. Fez os móveis da
+2 CONC  casa onde a família ainda mora.
+1 FAMC @F4@
+0 @I5@ INDI
+1 NAME Clara /Zanella/
+1 SEX F
+1 BIRT
+2 DATE 1947
+2 PLAC Pelotas, Rio Grande do Sul, Brasil
+1 DEAT
+2 DATE 2020
+1 NOTE Costureira. Falava o dialeto vêneto com 
+2 CONC os pais e o português com os filhos.
+1 FAMC @F5@
+0 @I6@ INDI
+1 NAME Antônio /Moreira/
+1 SEX M
+1 BIRT
+2 DATE 1941
+2 PLAC Pelotas, Rio Grande do Sul, Brasil
+1 DEAT
+2 DATE 2009
+1 NOTE Ferroviário por 32 anos na linha de Rio 
+2 CONC Grande a Bagé.
+1 FAMC @F6@
+0 @I7@ INDI
+1 NAME Rosa /Haddad/
+1 SEX F
+1 BIRT
+2 DATE 1950
+2 PLAC Pelotas, Rio Grande do Sul, Brasil
+1 NOTE Filha de imigrantes libaneses. Herdou a 
+2 CONC loja de tecidos do pai.
+1 FAMC @F7@
+0 @I8@ INDI
+1 NAME Wilhelm /Bauer/
+1 SEX M
+1 BIRT
+2 DATE 1910
+2 PLAC Pelotas, Rio Grande do Sul, Brasil
+1 DEAT
+2 DATE 1978
+1 NOTE Abriu a marcenaria Bauer & Filhos em 193
+2 CONC 6.
+1 FAMC @F8@
+0 @I9@ INDI
+1 NAME Frida /Schäfer/
+1 SEX F
+1 BIRT
+2 DATE 1914
+2 PLAC Pelotas, Rio Grande do Sul, Brasil
+1 DEAT
+2 DATE 1990
+1 NOTE Tocava órgão na igreja da comunidade por
+2 CONC  mais de 40 anos.
+1 FAMC @F9@
+0 @I10@ INDI
+1 NAME Giuseppe /Zanella/
+1 SEX M
+1 BIRT
+2 DATE 1912
+2 PLAC Pelotas, Rio Grande do Sul, Brasil
+1 DEAT
+2 DATE 1983
+1 NOTE Plantava uva na serra e fazia o vinho da
+2 CONC  família.
+1 FAMC @F10@
+0 @I11@ INDI
+1 NAME Maria /Tonin/
+1 SEX F
+1 BIRT
+2 DATE 1918
+2 PLAC Pelotas, Rio Grande do Sul, Brasil
+1 DEAT
+2 DATE 2001
+1 NOTE Teve nove filhos. Clara era a quinta.
+2 CONC 
+1 FAMC @F11@
+0 @I12@ INDI
+1 NAME Joaquim /Moreira/
+1 SEX M
+1 BIRT
+2 DATE 1905
+2 PLAC Viana do Castelo, Portugal
+1 DEAT
+2 DATE 1970
+1 NOTE Saiu de Viana do Castelo aos 20 anos e d
+2 CONC esembarcou em Rio Grande em 1925.
+1 FAMC @F12@
+0 @I13@ INDI
+1 NAME Benedita /Souza/
+1 SEX F
+1 BIRT
+2 DATE 1910
+2 PLAC Pelotas, Rio Grande do Sul, Brasil
+1 DEAT
+2 DATE 1988
+1 NOTE Doceira famosa no bairro. A receita do p
+2 CONC ão de ló passou para a filha e a neta.
+1 FAMC @F13@
+0 @I14@ INDI
+1 NAME Elias /Haddad/
+1 SEX M
+1 BIRT
+2 DATE 1920
+2 PLAC Zahlé, Líbano
+1 DEAT
+2 DATE 1995
+1 NOTE Chegou de Zahlé em 1947 e abriu uma loja
+2 CONC  de tecidos em Pelotas.
+1 FAMC @F14@
+0 @I15@ INDI
+1 NAME Samira /Nader/
+1 SEX F
+1 BIRT
+2 DATE 1925
+2 PLAC Zahlé, Líbano
+1 DEAT
+2 DATE 2012
+1 NOTE Contava que atravessou o oceano com um v
+2 CONC idro de sementes de figo no bolso.
+1 FAMC @F15@
+0 @I16@ INDI
+1 NAME August /Bauer/
+1 SEX M
+1 BIRT
+2 DATE 1878
+2 PLAC Darmstadt, Hessen, Alemanha
+1 DEAT
+2 DATE 1940
+1 NOTE Imigrou de Hessen em 1898, com 20 anos, 
+2 CONC e trabalhou na construção da ferrovia.
+1 FAMC @F16@
+0 @I17@ INDI
+1 NAME Emma /Vogt/
+1 SEX F
+1 BIRT
+2 DATE 1882
+2 PLAC Darmstadt, Hessen, Alemanha
+1 DEAT
+2 DATE 1951
+1 NOTE Veio com os pais em 1890, ainda criança.
+2 CONC 
+1 FAMC @F17@
+0 @I18@ INDI
+1 NAME Karl /Schäfer/
+1 SEX M
+1 BIRT
+2 DATE 1880
+2 PLAC Pelotas, Rio Grande do Sul, Brasil
+1 DEAT
+2 DATE 1952
+1 NOTE Primeiro da família nascido no Brasil.
+2 CONC 
+1 FAMC @F18@
+0 @I19@ INDI
+1 NAME Luise /Hartmann/
+1 SEX F
+1 BIRT
+2 DATE 1885
+2 PLAC Pelotas, Rio Grande do Sul, Brasil
+1 DEAT
+2 DATE 1960
+1 NOTE Os pais dela ainda não foram encontrados
+2 CONC .
+0 @I20@ INDI
+1 NAME Angelo /Zanella/
+1 SEX M
+1 BIRT
+2 DATE 1880
+2 PLAC Treviso, Veneto, Itália
+1 DEAT
+2 DATE 1945
+1 NOTE Chegou de Treviso em 1888, com os pais, 
+2 CONC e recebeu um lote na colônia.
+1 FAMC @F19@
+0 @I21@ INDI
+1 NAME Teresa /Bortolini/
+1 SEX F
+1 BIRT
+2 DATE 1884
+2 PLAC Treviso, Veneto, Itália
+1 DEAT
+2 DATE 1950
+1 NOTE Nasceu no navio, segundo a família. O re
+2 CONC gistro diz Gênova.
+0 @I22@ INDI
+1 NAME Pietro /Tonin/
+1 SEX M
+1 BIRT
+2 DATE 1885
+2 PLAC Treviso, Veneto, Itália
+1 DEAT
+2 DATE 1939
+1 NOTE Ferreiro na colônia.
+2 CONC 
+0 @I23@ INDI
+1 NAME Lucia /Fabris/
+1 SEX F
+1 BIRT
+2 DATE 1890
+2 PLAC Treviso, Veneto, Itália
+1 DEAT
+2 DATE 1966
+1 NOTE Parteira da comunidade.
+2 CONC 
+0 @I24@ INDI
+1 NAME Manuel /Moreira/
+1 SEX M
+1 BIRT
+2 DATE 1870
+2 PLAC Viana do Castelo, Portugal
+1 DEAT
+2 DATE 1931
+1 NOTE Pescador em Viana do Castelo. Nunca saiu
+2 CONC  de Portugal.
+1 FAMC @F20@
+0 @I25@ INDI
+1 NAME Ana /Pires/
+1 SEX F
+1 BIRT
+2 DATE 1875
+2 PLAC Viana do Castelo, Portugal
+1 DEAT
+2 DATE 1940
+1 NOTE Mãe de Joaquim e Fernando.
+2 CONC 
+0 @I26@ INDI
+1 NAME José /Souza/
+1 SEX M
+1 BIRT
+2 DATE 1880
+2 PLAC Pelotas, Rio Grande do Sul, Brasil
+1 DEAT
+2 DATE 1944
+1 NOTE Tropeiro.
+2 CONC 
+0 @I27@ INDI
+1 NAME Francisca /Ribeiro/
+1 SEX F
+1 BIRT
+2 DATE 1886
+2 PLAC Pelotas, Rio Grande do Sul, Brasil
+1 DEAT
+2 DATE 1950
+1 NOTE Lavadeira.
+2 CONC 
+0 @I28@ INDI
+1 NAME Youssef /Haddad/
+1 SEX M
+1 BIRT
+2 DATE 1890
+2 PLAC Zahlé, Líbano
+1 DEAT
+2 DATE 1958
+1 NOTE Comerciante de seda em Zahlé.
+2 CONC 
+1 FAMC @F21@
+0 @I29@ INDI
+1 NAME Mariam /Khoury/
+1 SEX F
+1 BIRT
+2 DATE 1895
+2 PLAC Zahlé, Líbano
+1 DEAT
+2 DATE 1970
+1 NOTE Ficou no Líbano.
+2 CONC 
+0 @I30@ INDI
+1 NAME Nabil /Nader/
+1 SEX M
+1 BIRT
+2 DATE 1895
+2 PLAC Zahlé, Líbano
+1 DEAT
+2 DATE 1960
+1 NOTE Professor de árabe.
+2 CONC 
+0 @I31@ INDI
+1 NAME Leila /Saad/
+1 SEX F
+1 BIRT
+2 DATE 1900
+2 PLAC Zahlé, Líbano
+1 DEAT
+2 DATE 1975
+0 @I32@ INDI
+1 NAME Friedrich /Bauer/
+1 SEX M
+1 BIRT
+2 DATE 1850
+2 PLAC Darmstadt, Hessen, Alemanha
+1 DEAT
+2 DATE 1910
+1 NOTE Lavrador em Hessen.
+2 CONC 
+1 FAMC @F22@
+0 @I33@ INDI
+1 NAME Katharina /Möller/
+1 SEX F
+1 BIRT
+2 DATE 1853
+2 PLAC Darmstadt, Hessen, Alemanha
+1 DEAT
+2 DATE 1919
+0 @I34@ INDI
+1 NAME Heinrich /Vogt/
+1 SEX M
+1 BIRT
+2 DATE 1855
+2 PLAC Darmstadt, Hessen, Alemanha
+1 DEAT
+2 DATE 1920
+1 NOTE Sapateiro. Trouxe a família em 1890.
+2 CONC 
+0 @I35@ INDI
+1 NAME Sophie /Brandt/
+1 SEX F
+1 BIRT
+2 DATE 1858
+2 PLAC Darmstadt, Hessen, Alemanha
+1 DEAT
+2 DATE 1930
+0 @I36@ INDI
+1 NAME Johann /Schäfer/
+1 SEX M
+1 BIRT
+2 DATE 1850
+2 PLAC Darmstadt, Hessen, Alemanha
+1 DEAT
+2 DATE 1915
+1 NOTE Desembarcou em 1874 e ajudou a fundar a 
+2 CONC escola da colônia.
+1 FAMC @F23@
+0 @I37@ INDI
+1 NAME Margarethe /Wolf/
+1 SEX F
+1 BIRT
+2 DATE 1855
+2 PLAC Darmstadt, Hessen, Alemanha
+1 DEAT
+2 DATE 1925
+0 @I38@ INDI
+1 NAME Domenico /Zanella/
+1 SEX M
+1 BIRT
+2 DATE 1850
+2 PLAC Treviso, Veneto, Itália
+1 DEAT
+2 DATE 1912
+1 NOTE Trouxe a família de Treviso em 1888.
+2 CONC 
+1 FAMC @F24@
+0 @I39@ INDI
+1 NAME Giovanna /Pase/
+1 SEX F
+1 BIRT
+2 DATE 1855
+2 PLAC Treviso, Veneto, Itália
+1 DEAT
+2 DATE 1920
+0 @I40@ INDI
+1 NAME Francisco /Moreira/
+1 SEX M
+1 BIRT
+2 DATE 1840
+2 PLAC Viana do Castelo, Portugal
+1 DEAT
+2 DATE 1900
+1 NOTE Pescador, como o filho.
+2 CONC 
+1 FAMC @F25@
+0 @I41@ INDI
+1 NAME Maria do Carmo /Lopes/
+1 SEX F
+1 BIRT
+2 DATE 1845
+2 PLAC Viana do Castelo, Portugal
+1 DEAT
+2 DATE 1910
+0 @I42@ INDI
+1 NAME Boutros /Haddad/
+1 SEX M
+1 BIRT
+2 DATE 1860
+2 PLAC Zahlé, Líbano
+1 DEAT
+2 DATE 1925
+0 @I43@ INDI
+1 NAME Hana /Azar/
+1 SEX F
+1 BIRT
+2 DATE 1865
+2 PLAC Zahlé, Líbano
+1 DEAT
+2 DATE 1930
+0 @I44@ INDI
+1 NAME Georg /Bauer/
+1 SEX M
+1 BIRT
+2 DATE 1822
+2 PLAC Darmstadt, Hessen, Alemanha
+1 DEAT
+2 DATE 1880
+1 FAMC @F26@
+0 @I45@ INDI
+1 NAME Anna Maria /Roth/
+1 SEX F
+1 BIRT
+2 DATE 1825
+2 PLAC Darmstadt, Hessen, Alemanha
+1 DEAT
+2 DATE 1888
+0 @I46@ INDI
+1 NAME Peter /Schäfer/
+1 SEX M
+1 BIRT
+2 DATE 1820
+2 PLAC Darmstadt, Hessen, Alemanha
+1 DEAT
+2 DATE 1871
+0 @I47@ INDI
+1 NAME Elisabeth /Kunz/
+1 SEX F
+1 BIRT
+2 DATE 1824
+2 PLAC Darmstadt, Hessen, Alemanha
+1 DEAT
+2 DATE 1890
+0 @I48@ INDI
+1 NAME Battista /Zanella/
+1 SEX M
+1 BIRT
+2 DATE 1820
+2 PLAC Treviso, Veneto, Itália
+1 DEAT
+2 DATE 1880
+0 @I49@ INDI
+1 NAME Rosa /Marcon/
+1 SEX F
+1 BIRT
+2 DATE 1825
+2 PLAC Treviso, Veneto, Itália
+1 DEAT
+2 DATE 1890
+0 @I50@ INDI
+1 NAME António /Moreira/
+1 SEX M
+1 BIRT
+2 DATE 1810
+2 PLAC Viana do Castelo, Portugal
+1 DEAT
+2 DATE 1870
+1 FAMC @F27@
+0 @I51@ INDI
+1 NAME Joana /Fernandes/
+1 SEX F
+1 BIRT
+2 DATE 1815
+2 PLAC Viana do Castelo, Portugal
+1 DEAT
+2 DATE 1880
+0 @I52@ INDI
+1 NAME Johann Adam /Bauer/
+1 SEX M
+1 BIRT
+2 DATE 1790
+2 PLAC Darmstadt, Hessen, Alemanha
+1 DEAT
+2 DATE 1850
+1 NOTE O mais antigo da linha Bauer encontrado 
+2 CONC até agora.
+0 @I53@ INDI
+1 NAME Christina /Lang/
+1 SEX F
+1 BIRT
+2 DATE 1795
+2 PLAC Darmstadt, Hessen, Alemanha
+1 DEAT
+2 DATE 1860
+0 @I54@ INDI
+1 NAME José /Moreira/
+1 SEX M
+1 BIRT
+2 DATE 1780
+2 PLAC Viana do Castelo, Portugal
+1 DEAT
+2 DATE 1840
+1 NOTE O mais antigo da linha Moreira.
+2 CONC 
+0 @I55@ INDI
+1 NAME Rita /Gomes/
+1 SEX F
+1 BIRT
+2 DATE 1785
+2 PLAC Viana do Castelo, Portugal
+1 DEAT
+2 DATE 1850
+0 @F1@ FAM
+1 HUSB @I2@
+1 WIFE @I3@
+1 CHIL @I1@
+0 @F2@ FAM
+1 HUSB @I4@
+1 WIFE @I5@
+1 CHIL @I2@
+0 @F3@ FAM
+1 HUSB @I6@
+1 WIFE @I7@
+1 CHIL @I3@
+0 @F4@ FAM
+1 HUSB @I8@
+1 WIFE @I9@
+1 CHIL @I4@
+0 @F5@ FAM
+1 HUSB @I10@
+1 WIFE @I11@
+1 CHIL @I5@
+0 @F6@ FAM
+1 HUSB @I12@
+1 WIFE @I13@
+1 CHIL @I6@
+0 @F7@ FAM
+1 HUSB @I14@
+1 WIFE @I15@
+1 CHIL @I7@
+0 @F8@ FAM
+1 HUSB @I16@
+1 WIFE @I17@
+1 CHIL @I8@
+0 @F9@ FAM
+1 HUSB @I18@
+1 WIFE @I19@
+1 CHIL @I9@
+0 @F10@ FAM
+1 HUSB @I20@
+1 WIFE @I21@
+1 CHIL @I10@
+0 @F11@ FAM
+1 HUSB @I22@
+1 WIFE @I23@
+1 CHIL @I11@
+0 @F12@ FAM
+1 HUSB @I24@
+1 WIFE @I25@
+1 CHIL @I12@
+0 @F13@ FAM
+1 HUSB @I26@
+1 WIFE @I27@
+1 CHIL @I13@
+0 @F14@ FAM
+1 HUSB @I28@
+1 WIFE @I29@
+1 CHIL @I14@
+0 @F15@ FAM
+1 HUSB @I30@
+1 WIFE @I31@
+1 CHIL @I15@
+0 @F16@ FAM
+1 HUSB @I32@
+1 WIFE @I33@
+1 CHIL @I16@
+0 @F17@ FAM
+1 HUSB @I34@
+1 WIFE @I35@
+1 CHIL @I17@
+0 @F18@ FAM
+1 HUSB @I36@
+1 WIFE @I37@
+1 CHIL @I18@
+0 @F19@ FAM
+1 HUSB @I38@
+1 WIFE @I39@
+1 CHIL @I20@
+0 @F20@ FAM
+1 HUSB @I40@
+1 WIFE @I41@
+1 CHIL @I24@
+0 @F21@ FAM
+1 HUSB @I42@
+1 WIFE @I43@
+1 CHIL @I28@
+0 @F22@ FAM
+1 HUSB @I44@
+1 WIFE @I45@
+1 CHIL @I32@
+0 @F23@ FAM
+1 HUSB @I46@
+1 WIFE @I47@
+1 CHIL @I36@
+0 @F24@ FAM
+1 HUSB @I48@
+1 WIFE @I49@
+1 CHIL @I38@
+0 @F25@ FAM
+1 HUSB @I50@
+1 WIFE @I51@
+1 CHIL @I40@
+0 @F26@ FAM
+1 HUSB @I52@
+1 WIFE @I53@
+1 CHIL @I44@
+0 @F27@ FAM
+1 HUSB @I54@
+1 WIFE @I55@
+1 CHIL @I50@
+0 TRLR

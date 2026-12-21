@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Árvore da família · Entrar</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* ======== CORES ======== */
+  /* as mesmas da árvore: céu, campo, folhas, casca e o cartão creme das fichas */
+  :root {
+    color-scheme: light dark;
+    --ceu-alto: #4f7fc4;
+    --ceu-baixo: #a9cdee;
+    --horizonte: #e4f1f8;
+    --campo-claro: #7fb562;
+    --campo-escuro: #4c8a3c;
+    --morro: #5f9650;
+    --morro-longe: #86b4a0;
+    --nuvem: #ffffff;
+    --cartao: #fffdf9;
+    --tinta: #1d1a16;
+    --apagado: #6b645b;
+    --borda: #ddd5ca;
+    --folha: #3f7d3a;
+    --folha-hover: #356a31;
+    --erro: #c4452f;
+    --foco: #3f7fd0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ceu-alto: #081325;
+      --ceu-baixo: #16304f;
+      --horizonte: #2a4a66;
+      --campo-claro: #2f5a2a;
+      --campo-escuro: #1c3a1a;
+      --morro: #244a22;
+      --morro-longe: #2c4a52;
+      --nuvem: #c9d6e6;
+      --cartao: #151a14;
+      --tinta: #e9eee4;
+      --apagado: #a3ab9c;
+      --borda: #2f382b;
+      --folha: #6fae5f;
+      --folha-hover: #7fbe6f;
+      --erro: #f0846f;
+      --foco: #8fbdf5;
+    }
+  }
+
+  /* ======== PÁGINA ======== */
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body {
+    font: 16px/1.5 Inter, system-ui, -apple-system, sans-serif;
+    color: var(--tinta);
+    background: linear-gradient(var(--ceu-alto) 0%, var(--ceu-baixo) 52%, var(--horizonte) 66%);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  /* paisagem atrás de tudo: nuvens, morros e o campo */
+  .paisagem {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+  }
+  .estrelas { display: none; }
+  @media (prefers-color-scheme: dark) {
+    .estrelas { display: inline; }
+    .nuvens { opacity: .18; }
+  }
+
+  .pagina {
+    position: relative;
+    z-index: 1;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(320px, 420px);
+    align-items: end;
+    gap: 16px 48px;
+    padding: 24px clamp(16px, 6vw, 88px) 0;
+  }
+
+  /* ======== ÁRVORE ======== */
+  .arvore {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    max-height: 88vh;
+    justify-self: center;
+  }
+
+  /* ======== CARTÃO DE LOGIN ======== */
+  .cartao {
+    align-self: center;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 0 8vh;
+    background: var(--cartao);
+    border-radius: 18px;
+    padding: 28px 28px 22px;
+    box-shadow: 0 22px 60px rgba(8, 22, 40, .30), 0 2px 6px rgba(8, 22, 40, .12);
+  }
+  .selo {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: #2f5f3a;
+    display: grid;
+    place-items: center;
+    margin-bottom: 16px;
+  }
+  .selo svg { width: 34px; height: 34px; }
+  h1 {
+    margin: 0;
+    font-size: 28px;
+    line-height: 1.15;
+    font-weight: 700;
+    letter-spacing: -.02em;
+  }
+  .texto {
+    margin: 8px 0 22px;
+    color: var(--apagado);
+    font-size: 15.5px;
+  }
+  .erro {
+    margin: -8px 0 16px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--erro);
+    color: var(--erro);
+    font-size: 14.5px;
+    font-weight: 500;
+  }
+  label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+  .campo {
+    position: relative;
+    margin-bottom: 16px;
+  }
+  .campo input {
+    width: 100%;
+    height: 50px;
+    padding: 0 96px 0 14px;
+    font: inherit;
+    font-size: 16px;
+    color: var(--tinta);
+    background: transparent;
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+  }
+  .campo input[aria-invalid="true"] { border-color: var(--erro); }
+  .botao-mostrar {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    height: 40px;
+    padding: 0 12px;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--apagado);
+    background: none;
+    border: 0;
+    border-radius: 9px;
+    cursor: pointer;
+  }
+  .botao-mostrar:hover { color: var(--tinta); }
+  .botao-entrar {
+    width: 100%;
+    height: 50px;
+    font: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+    background: var(--folha);
+    border: 0;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .botao-entrar:hover { background: var(--folha-hover); }
+  .botao-entrar:disabled { opacity: .7; cursor: progress; }
+  @media (prefers-color-scheme: dark) {
+    .botao-entrar { color: #0f1a0d; }
+  }
+  .ajuda {
+    margin: 16px 0 0;
+    font-size: 13.5px;
+    color: var(--apagado);
+    text-align: center;
+  }
+  input:focus-visible, button:focus-visible {
+    outline: 3px solid var(--foco);
+    outline-offset: 2px;
+  }
+
+  /* balança o cartão quando a senha está errada */
+  .tremendo { animation: tremer .42s ease-in-out; }
+  @keyframes tremer {
+    0%, 100% { transform: translateX(0); }
+    20% { transform: translateX(-8px); }
+    40% { transform: translateX(7px); }
+    60% { transform: translateX(-5px); }
+    80% { transform: translateX(3px); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .tremendo { animation: none; }
+  }
+
+  /* ======== CELULAR ======== */
+  /* no celular o cartão fica no céu e a árvore embaixo, em cima do campo */
+  @media (max-width: 760px) {
+    .pagina {
+      grid-template-columns: 1fr;
+      grid-template-rows: auto 1fr;
+      align-items: start;
+      padding: 20px 16px 0;
+      gap: 8px;
+    }
+    .cartao {
+      order: -1;
+      margin: 4vh auto 0;
+      padding: 24px 22px 20px;
+    }
+    .arvore {
+      align-self: end;
+      max-height: 40vh;
+      max-height: 40svh;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- ======== PAISAGEM ======== -->
+<svg class="paisagem" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <defs>
+    <linearGradient id="gradienteCampo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="var(--campo-claro)"/>
+      <stop offset="1" stop-color="var(--campo-escuro)"/>
+    </linearGradient>
+  </defs>
+  <g class="estrelas" fill="#fff">
+    <circle cx="120" cy="80" r="1.6"/><circle cx="260" cy="150" r="1.1"/><circle cx="410" cy="60" r="1.4"/>
+    <circle cx="560" cy="190" r="1"/><circle cx="690" cy="90" r="1.7"/><circle cx="830" cy="40" r="1.1"/>
+    <circle cx="980" cy="140" r="1.4"/><circle cx="1120" cy="70" r="1"/><circle cx="1260" cy="170" r="1.5"/>
+    <circle cx="1370" cy="60" r="1.2"/><circle cx="330" cy="260" r="1"/><circle cx="1040" cy="260" r="1.1"/>
+    <circle cx="760" cy="300" r="1.2"/><circle cx="60" cy="300" r="1"/><circle cx="1400" cy="330" r="1"/>
+  </g>
+  <g class="nuvens" fill="var(--nuvem)" opacity=".85">
+    <ellipse cx="230" cy="170" rx="120" ry="26"/><ellipse cx="300" cy="150" rx="70" ry="30"/>
+    <ellipse cx="1120" cy="110" rx="150" ry="28"/><ellipse cx="1060" cy="92" rx="70" ry="28"/>
+    <ellipse cx="760" cy="250" rx="90" ry="18"/>
+  </g>
+  <path d="M0 640 C160 600 300 610 430 625 C560 640 640 590 790 600 C930 610 1050 640 1190 615 C1300 597 1380 605 1440 615 L1440 900 L0 900 Z" fill="var(--morro-longe)"/>
+  <path d="M0 675 C200 650 380 660 560 672 C760 686 940 650 1130 662 C1260 670 1360 666 1440 660 L1440 900 L0 900 Z" fill="var(--morro)"/>
+  <rect x="0" y="700" width="1440" height="200" fill="url(#gradienteCampo)"/>
+  <path d="M0 700 C300 688 600 694 900 690 C1100 687 1300 694 1440 690 L1440 712 L0 712 Z" fill="url(#gradienteCampo)"/>
+</svg>
+
+<main class="pagina">
+
+  <!-- ======== ÁRVORE ======== -->
+  <!-- copas redondas como na árvore 3D, com etiquetas em branco no lugar dos nomes -->
+  <svg class="arvore" viewBox="0 0 560 600" role="img" aria-label="Ilustração de uma árvore">
+    <ellipse cx="280" cy="566" rx="250" ry="34" fill="var(--campo-escuro)" opacity=".55"/>
+    <ellipse cx="280" cy="560" rx="170" ry="16" fill="#000" opacity=".14"/>
+    <!-- galhos -->
+    <g fill="none" stroke="#6b4a2e" stroke-linecap="round">
+      <path d="M268 470 C250 420 215 385 168 362" stroke-width="16"/>
+      <path d="M286 455 C305 400 345 360 398 338" stroke-width="16"/>
+      <path d="M276 420 C270 360 274 300 282 238" stroke-width="15"/>
+      <path d="M222 395 C192 360 160 330 120 312" stroke-width="10"/>
+      <path d="M330 380 C366 344 404 318 446 300" stroke-width="10"/>
+      <path d="M279 300 C250 270 230 240 214 206" stroke-width="9"/>
+      <path d="M281 290 C312 262 336 236 352 200" stroke-width="9"/>
+    </g>
+    <!-- tronco -->
+    <path d="M248 568 C256 520 262 470 264 420 C266 370 268 320 272 262 L292 262 C294 320 294 370 294 420 C296 470 302 520 314 568 Z" fill="#6b4a2e"/>
+    <path d="M268 560 C272 520 274 480 274 440 C274 410 272 386 270 360" fill="none" stroke="#5a3d25" stroke-width="3" opacity=".7"/>
+    <path d="M292 556 C288 520 284 486 284 450" fill="none" stroke="#7d5838" stroke-width="2" opacity=".7"/>
+    <!-- copas -->
+    <g>
+      <circle cx="150" cy="330" r="62" fill="#3f7d3a"/><circle cx="112" cy="318" r="44" fill="#4f8c43"/>
+      <circle cx="176" cy="296" r="48" fill="#5a9a4c"/><circle cx="142" cy="290" r="36" fill="#7cbf62"/>
+      <circle cx="420" cy="312" r="62" fill="#3f7d3a"/><circle cx="458" cy="296" r="44" fill="#4f8c43"/>
+      <circle cx="392" cy="282" r="48" fill="#5a9a4c"/><circle cx="430" cy="270" r="36" fill="#7cbf62"/>
+      <circle cx="282" cy="210" r="78" fill="#3f7d3a"/><circle cx="228" cy="200" r="54" fill="#4f8c43"/>
+      <circle cx="338" cy="196" r="56" fill="#4f8c43"/><circle cx="282" cy="160" r="60" fill="#5a9a4c"/>
+      <circle cx="258" cy="140" r="40" fill="#7cbf62"/><circle cx="312" cy="128" r="30" fill="#8fcd72"/>
+      <circle cx="214" cy="246" r="40" fill="#5a9a4c"/><circle cx="352" cy="244" r="40" fill="#5a9a4c"/>
+    </g>
+    <!-- etiquetas em branco, como as dos nomes -->
+    <g>
+      <rect x="96" y="318" width="66" height="22" rx="11" fill="#fffdf9" opacity=".94"/><circle cx="108" cy="329" r="7" fill="#d79a5a"/>
+      <rect x="398" y="292" width="66" height="22" rx="11" fill="#fffdf9" opacity=".94"/><circle cx="410" cy="303" r="7" fill="#d65c7a"/>
+      <rect x="244" y="150" width="76" height="24" rx="12" fill="#fffdf9" opacity=".94"/><circle cx="257" cy="162" r="7.5" fill="#5a9bd8"/>
+      <rect x="196" y="232" width="62" height="22" rx="11" fill="#fffdf9" opacity=".94"/><circle cx="208" cy="243" r="7" fill="#d8a92b"/>
+      <rect x="322" y="224" width="62" height="22" rx="11" fill="#fffdf9" opacity=".94"/><circle cx="334" cy="235" r="7" fill="#8b6fc0"/>
+      <rect x="248" y="470" width="66" height="22" rx="11" fill="#fffdf9" opacity=".94"/><circle cx="260" cy="481" r="7" fill="#4f9a6a"/>
+    </g>
+    <g fill="#e6ecef" opacity=".75">
+      <rect x="118" y="326" width="34" height="6" rx="3"/><rect x="420" y="300" width="34" height="6" rx="3"/>
+      <rect x="270" y="159" width="40" height="6" rx="3"/><rect x="218" y="240" width="30" height="6" rx="3"/>
+      <rect x="344" y="232" width="30" height="6" rx="3"/><rect x="270" y="478" width="34" height="6" rx="3"/>
+    </g>
+  </svg>
+
+  <!-- ======== LOGIN ======== -->
+  <form class="cartao" id="formularioLogin" method="post" action="/entrar">
+    <div class="selo" aria-hidden="true">
+      <svg viewBox="0 0 64 64"><path d="M30 56h4V38l7-6-2-2-5 4V24h-4v10l-5-4-2 2 7 6z" fill="#8a6440"/><circle cx="32" cy="22" r="12" fill="#7cbf62"/><circle cx="21" cy="29" r="9" fill="#5a9a4c"/><circle cx="43" cy="29" r="9" fill="#4f8c43"/></svg>
+    </div>
+    <h1 data-t="titulo">Árvore da família</h1>
+    <p class="texto" data-t="texto">Só quem é da família entra aqui. Digite a senha para ver a árvore.</p>
+
+    <p class="erro" id="mensagemErro" role="alert" hidden data-t="erro">Senha errada. Confere e tenta de novo.</p>
+
+    <label for="inputSenha" data-t="senha">Senha</label>
+    <div class="campo">
+      <input id="inputSenha" name="senha" type="password" autocomplete="current-password" required autofocus>
+      <button type="button" class="botao-mostrar" id="botaoMostrarSenha" aria-pressed="false" data-t="mostrar">Mostrar</button>
+    </div>
+
+    <button type="submit" class="botao-entrar" id="botaoEntrar" data-t="entrar">Entrar</button>
+
+    <p class="ajuda" data-t="ajuda">Esqueceu a senha? Peça para quem montou a árvore.</p>
+  </form>
+</main>
+
+<script>
+  // ======== TELA DE LOGIN ========
+
+  // ======== TEXTOS (português e inglês, pelo idioma do navegador) ========
+  const TEXTOS_LOGIN = {
+    pt: {
+      pagina: "Árvore da família · Entrar",
+      titulo: "Árvore da família",
+      texto: "Só quem é da família entra aqui. Digite a senha para ver a árvore.",
+      erro: "Senha errada. Confere e tenta de novo.",
+      limite: "Muitas tentativas seguidas. Espera um minuto e tenta de novo.",
+      senha: "Senha",
+      mostrar: "Mostrar",
+      esconder: "Esconder",
+      entrar: "Entrar",
+      conferindo: "Conferindo...",
+      ajuda: "Esqueceu a senha? Peça para quem montou a árvore."
+    },
+    en: {
+      pagina: "Family tree · Log in",
+      titulo: "Family tree",
+      texto: "This tree is for the family. Enter the password to see it.",
+      erro: "Wrong password. Check it and try again.",
+      limite: "Too many attempts. Wait a minute and try again.",
+      senha: "Password",
+      mostrar: "Show",
+      esconder: "Hide",
+      entrar: "Log in",
+      conferindo: "Checking...",
+      ajuda: "Forgot the password? Ask whoever set up the tree."
+    }
+  };
+
+  // ?lang=en ou ?lang=pt no endereço manda; senão, vai pelo idioma do navegador
+  function escolherIdioma() {
+    const pedido = new URLSearchParams(window.location.search).get("lang");
+    if (pedido === "pt" || pedido === "en") {
+      return pedido;
+    }
+    if (navigator.language && navigator.language.toLowerCase().startsWith("pt")) {
+      return "pt";
+    }
+    return "en";
+  }
+  const IDIOMA = escolherIdioma();
+  const TL = TEXTOS_LOGIN[IDIOMA];
+
+  // troca os textos marcados com data-t
+  function traduzirLogin() {
+    document.documentElement.lang = IDIOMA === "pt" ? "pt-BR" : "en";
+    document.title = TL.pagina;
+    document.querySelectorAll("[data-t]").forEach(function (elemento) {
+      elemento.textContent = TL[elemento.dataset.t];
+    });
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    traduzirLogin();
+    mostrarErroSeASenhaEstavaErrada();
+    adicionarEventoMostrarSenha();
+    adicionarEventoEnviarFormulario();
+  });
+
+  // Se o servidor mandou de volta com ?erro=1, mostra a mensagem e balança o cartão
+  function mostrarErroSeASenhaEstavaErrada() {
+    const parametros = new URLSearchParams(window.location.search);
+    const tipoDeErro = parametros.get("erro");
+    if (tipoDeErro !== "1" && tipoDeErro !== "limite") {
+      return;
+    }
+
+    const mensagemErro = document.querySelector("#mensagemErro");
+    if (tipoDeErro === "limite") {
+      mensagemErro.textContent = TL.limite;
+    }
+    const cartaoLogin = document.querySelector("#formularioLogin");
+    const inputSenha = document.querySelector("#inputSenha");
+
+    mensagemErro.hidden = false;
+    cartaoLogin.classList.add("tremendo");
+    inputSenha.setAttribute("aria-invalid", "true");
+    inputSenha.setAttribute("aria-describedby", "mensagemErro");
+
+    // tira o ?erro=1 do endereço, para a mensagem não voltar se a pessoa recarregar
+    window.history.replaceState(null, "", "/login");
+  }
+
+  // Botão que mostra ou esconde a senha digitada
+  function adicionarEventoMostrarSenha() {
+    const inputSenha = document.querySelector("#inputSenha");
+    const botaoMostrarSenha = document.querySelector("#botaoMostrarSenha");
+
+    botaoMostrarSenha.addEventListener("click", function () {
+      if (inputSenha.type === "password") {
+        inputSenha.type = "text";
+        botaoMostrarSenha.textContent = TL.esconder;
+        botaoMostrarSenha.setAttribute("aria-pressed", "true");
+      } else {
+        inputSenha.type = "password";
+        botaoMostrarSenha.textContent = TL.mostrar;
+        botaoMostrarSenha.setAttribute("aria-pressed", "false");
+      }
+      inputSenha.focus();
+    });
+  }
+
+  // Quando envia, trava o botão para não mandar a senha duas vezes
+  function adicionarEventoEnviarFormulario() {
+    const formularioLogin = document.querySelector("#formularioLogin");
+    const botaoEntrar = document.querySelector("#botaoEntrar");
+
+    formularioLogin.addEventListener("submit", function () {
+      botaoEntrar.disabled = true;
+      botaoEntrar.textContent = TL.conferindo;
+    });
+
+    // se a pessoa voltar para esta tela pelo botão "voltar", destrava o botão
+    window.addEventListener("pageshow", function () {
+      botaoEntrar.disabled = false;
+      botaoEntrar.textContent = TL.entrar;
+    });
+  }
+</script>
+</body>
+</html>

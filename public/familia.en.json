@@ -1,0 +1,753 @@
+{
+  "titulo": "The Moreira Bauer family (example)",
+  "idioma": "en",
+  "raiz": "lucas",
+  "origens": {
+    "br": {
+      "nome": "Brazil",
+      "cor": "#d9a05f"
+    },
+    "pt": {
+      "nome": "Portugal",
+      "cor": "#4f9e74"
+    },
+    "it": {
+      "nome": "Italy",
+      "cor": "#d4607e"
+    },
+    "de": {
+      "nome": "Germany",
+      "cor": "#5fa8d3"
+    },
+    "lb": {
+      "nome": "Lebanon",
+      "cor": "#8d78b8"
+    }
+  },
+  "pessoas": [
+    {
+      "id": "lucas",
+      "nome": "Lucas Moreira Bauer",
+      "sexo": "M",
+      "nascimento": 2001,
+      "vivo": true,
+      "origem": "br",
+      "pai": "rafael",
+      "mae": "helena",
+      "resumo": "Where the tree starts. Everything above comes from family papers and church records.",
+      "fonte": "Made-up example for the demo."
+    },
+    {
+      "id": "rafael",
+      "nome": "Rafael Bauer",
+      "sexo": "M",
+      "nascimento": 1972,
+      "vivo": true,
+      "origem": "br",
+      "pai": "ernesto",
+      "mae": "clara",
+      "resumo": "Agronomist in Pelotas. He kept the box of papers that started this research.",
+      "fonte": "Made-up example for the demo."
+    },
+    {
+      "id": "helena",
+      "nome": "Helena Moreira",
+      "sexo": "F",
+      "nascimento": 1975,
+      "vivo": true,
+      "origem": "br",
+      "pai": "antonio",
+      "mae": "rosa",
+      "resumo": "History teacher. She recorded the conversations with grandma Samira.",
+      "fonte": "Made-up example for the demo."
+    },
+    {
+      "id": "ernesto",
+      "nome": "Ernesto Bauer",
+      "sexo": "M",
+      "nascimento": 1944,
+      "morte": 2015,
+      "origem": "br",
+      "pai": "wilhelm",
+      "mae": "frida",
+      "resumo": "A carpenter like his father. He built the furniture in the house where the family still lives.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record"
+    },
+    {
+      "id": "clara",
+      "nome": "Clara Zanella",
+      "sexo": "F",
+      "nascimento": 1947,
+      "morte": 2020,
+      "origem": "br",
+      "pai": "giuseppe",
+      "mae": "maria-tonin",
+      "resumo": "A seamstress. She spoke Venetian with her parents and Portuguese with her children.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record"
+    },
+    {
+      "id": "antonio",
+      "nome": "Antônio Moreira",
+      "sexo": "M",
+      "nascimento": 1941,
+      "morte": 2009,
+      "origem": "br",
+      "pai": "joaquim",
+      "mae": "benedita",
+      "resumo": "Worked 32 years for the railway between Rio Grande and Bagé.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record"
+    },
+    {
+      "id": "rosa",
+      "nome": "Rosa Haddad",
+      "sexo": "F",
+      "nascimento": 1950,
+      "vivo": true,
+      "origem": "br",
+      "pai": "elias",
+      "mae": "samira",
+      "resumo": "Daughter of Lebanese immigrants. She took over her father's fabric shop.",
+      "fonte": "Made-up example for the demo."
+    },
+    {
+      "id": "wilhelm",
+      "nome": "Wilhelm Bauer",
+      "sexo": "M",
+      "nascimento": 1910,
+      "morte": 1978,
+      "origem": "br",
+      "pai": "august",
+      "mae": "emma",
+      "resumo": "Opened the Bauer & Sons carpentry shop in 1936.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record"
+    },
+    {
+      "id": "frida",
+      "nome": "Frida Schäfer",
+      "sexo": "F",
+      "nascimento": 1914,
+      "morte": 1990,
+      "origem": "br",
+      "pai": "karl",
+      "mae": "luise",
+      "resumo": "Played the church organ for more than 40 years.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record"
+    },
+    {
+      "id": "giuseppe",
+      "nome": "Giuseppe Zanella",
+      "sexo": "M",
+      "nascimento": 1912,
+      "morte": 1983,
+      "origem": "br",
+      "pai": "angelo",
+      "mae": "teresa",
+      "resumo": "Grew grapes in the hills and made the family wine.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record"
+    },
+    {
+      "id": "maria-tonin",
+      "nome": "Maria Tonin",
+      "sexo": "F",
+      "nascimento": 1918,
+      "morte": 2001,
+      "origem": "br",
+      "pai": "pietro",
+      "mae": "lucia",
+      "resumo": "Had nine children. Clara was the fifth.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record"
+    },
+    {
+      "id": "joaquim",
+      "nome": "Joaquim Moreira",
+      "sexo": "M",
+      "nascimento": 1905,
+      "morte": 1970,
+      "origem": "pt",
+      "pai": "manuel",
+      "mae": "ana-pires",
+      "resumo": "Left Viana do Castelo at 20 and landed in Rio Grande in 1925.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record",
+      "historia": [
+        "He came alone, with a wooden suitcase and the address of a cousin who worked at the port. Two years later he was a cargo inspector.",
+        "He wrote to his mother every Christmas. Three of those letters are still in the family."
+      ],
+      "imagens": [
+        {
+          "arquivo": "imagens/passagem-1925.svg",
+          "legenda": "Third-class ticket, Leixões → Rio Grande, 1925 (illustration).",
+          "credito": "Example illustration"
+        }
+      ],
+      "extras": [
+        {
+          "titulo": "The brother who stayed",
+          "texto": [
+            "Joaquim had a younger brother, Fernando, who stayed in Portugal to look after their mother. They never met again, but wrote to each other until 1968."
+          ],
+          "imagens": [
+            {
+              "arquivo": "imagens/carta-1931.svg",
+              "legenda": "Letter from Fernando to Joaquim, 1931 (illustration).",
+              "credito": "Example illustration"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "benedita",
+      "nome": "Benedita Souza",
+      "sexo": "F",
+      "nascimento": 1910,
+      "morte": 1988,
+      "origem": "br",
+      "pai": "jose-souza",
+      "mae": "francisca",
+      "resumo": "Well known in the neighbourhood for her cakes. Her sponge cake recipe went down to her daughter and granddaughter.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Family memory"
+    },
+    {
+      "id": "elias",
+      "nome": "Elias Haddad",
+      "sexo": "M",
+      "nascimento": 1920,
+      "morte": 1995,
+      "origem": "lb",
+      "pai": "youssef",
+      "mae": "mariam",
+      "resumo": "Came from Zahlé in 1947 and opened a fabric shop in Pelotas.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record"
+    },
+    {
+      "id": "samira",
+      "nome": "Samira Nader",
+      "sexo": "F",
+      "nascimento": 1925,
+      "morte": 2012,
+      "origem": "lb",
+      "pai": "nabil",
+      "mae": "leila",
+      "resumo": "She used to say she crossed the ocean with a jar of fig seeds in her pocket.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Family memory"
+    },
+    {
+      "id": "august",
+      "nome": "August Bauer",
+      "sexo": "M",
+      "nascimento": 1878,
+      "morte": 1940,
+      "origem": "de",
+      "pai": "friedrich",
+      "mae": "katharina",
+      "resumo": "Emigrated from Hesse in 1898, at 20, and worked building the railway.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record"
+    },
+    {
+      "id": "emma",
+      "nome": "Emma Vogt",
+      "sexo": "F",
+      "nascimento": 1882,
+      "morte": 1951,
+      "origem": "de",
+      "pai": "heinrich",
+      "mae": "sophie",
+      "resumo": "Came with her parents in 1890, as a child.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record"
+    },
+    {
+      "id": "karl",
+      "nome": "Karl Schäfer",
+      "sexo": "M",
+      "nascimento": 1880,
+      "morte": 1952,
+      "origem": "br",
+      "pai": "johann-schafer",
+      "mae": "margarethe",
+      "resumo": "The first of the family born in Brazil.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record"
+    },
+    {
+      "id": "luise",
+      "nome": "Luise Hartmann",
+      "sexo": "F",
+      "nascimento": 1885,
+      "morte": 1960,
+      "origem": "br",
+      "resumo": "Her parents have not been found yet.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Approximate date"
+    },
+    {
+      "id": "angelo",
+      "nome": "Angelo Zanella",
+      "sexo": "M",
+      "nascimento": 1880,
+      "morte": 1945,
+      "origem": "it",
+      "pai": "domenico",
+      "mae": "giovanna",
+      "resumo": "Arrived from Treviso in 1888 with his parents and got a plot in the colony.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record"
+    },
+    {
+      "id": "teresa",
+      "nome": "Teresa Bortolini",
+      "sexo": "F",
+      "nascimento": 1884,
+      "morte": 1950,
+      "origem": "it",
+      "resumo": "Born on the ship, according to the family. The record says Genoa.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Sources disagree"
+    },
+    {
+      "id": "pietro",
+      "nome": "Pietro Tonin",
+      "sexo": "M",
+      "nascimento": 1885,
+      "morte": 1939,
+      "origem": "it",
+      "resumo": "Blacksmith in the colony.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record"
+    },
+    {
+      "id": "lucia",
+      "nome": "Lucia Fabris",
+      "sexo": "F",
+      "nascimento": 1890,
+      "morte": 1966,
+      "origem": "it",
+      "resumo": "The community midwife.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Family memory"
+    },
+    {
+      "id": "manuel",
+      "nome": "Manuel Moreira",
+      "sexo": "M",
+      "nascimento": 1870,
+      "morte": 1931,
+      "origem": "pt",
+      "pai": "francisco",
+      "mae": "maria-carmo",
+      "resumo": "Fisherman in Viana do Castelo. He never left Portugal.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record"
+    },
+    {
+      "id": "ana-pires",
+      "nome": "Ana Pires",
+      "sexo": "F",
+      "nascimento": 1875,
+      "morte": 1940,
+      "origem": "pt",
+      "resumo": "Mother of Joaquim and Fernando.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record"
+    },
+    {
+      "id": "jose-souza",
+      "nome": "José Souza",
+      "sexo": "M",
+      "nascimento": 1880,
+      "morte": 1944,
+      "origem": "br",
+      "resumo": "A cattle drover.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Approximate date"
+    },
+    {
+      "id": "francisca",
+      "nome": "Francisca Ribeiro",
+      "sexo": "F",
+      "nascimento": 1886,
+      "morte": 1950,
+      "origem": "br",
+      "resumo": "A washerwoman.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Approximate date"
+    },
+    {
+      "id": "youssef",
+      "nome": "Youssef Haddad",
+      "sexo": "M",
+      "nascimento": 1890,
+      "morte": 1958,
+      "origem": "lb",
+      "pai": "boutros",
+      "mae": "hana",
+      "resumo": "A silk merchant in Zahlé.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Only in shared online trees"
+    },
+    {
+      "id": "mariam",
+      "nome": "Mariam Khoury",
+      "sexo": "F",
+      "nascimento": 1895,
+      "morte": 1970,
+      "origem": "lb",
+      "resumo": "Stayed in Lebanon.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Only in shared online trees"
+    },
+    {
+      "id": "nabil",
+      "nome": "Nabil Nader",
+      "sexo": "M",
+      "nascimento": 1895,
+      "morte": 1960,
+      "origem": "lb",
+      "resumo": "An Arabic teacher.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Only in shared online trees"
+    },
+    {
+      "id": "leila",
+      "nome": "Leila Saad",
+      "sexo": "F",
+      "nascimento": 1900,
+      "morte": 1975,
+      "origem": "lb",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Only in shared online trees"
+    },
+    {
+      "id": "friedrich",
+      "nome": "Friedrich Bauer",
+      "sexo": "M",
+      "nascimento": 1850,
+      "morte": 1910,
+      "origem": "de",
+      "pai": "georg",
+      "mae": "anna-roth",
+      "resumo": "A farmer in Hesse.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record"
+    },
+    {
+      "id": "katharina",
+      "nome": "Katharina Möller",
+      "sexo": "F",
+      "nascimento": 1853,
+      "morte": 1919,
+      "origem": "de",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record"
+    },
+    {
+      "id": "heinrich",
+      "nome": "Heinrich Vogt",
+      "sexo": "M",
+      "nascimento": 1855,
+      "morte": 1920,
+      "origem": "de",
+      "resumo": "A shoemaker. Brought the family over in 1890.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record"
+    },
+    {
+      "id": "sophie",
+      "nome": "Sophie Brandt",
+      "sexo": "F",
+      "nascimento": 1858,
+      "morte": 1930,
+      "origem": "de",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record"
+    },
+    {
+      "id": "johann-schafer",
+      "nome": "Johann Schäfer",
+      "sexo": "M",
+      "nascimento": 1850,
+      "morte": 1915,
+      "origem": "de",
+      "pai": "peter-schafer",
+      "mae": "elisabeth",
+      "resumo": "Landed in 1874 and helped found the colony school.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record"
+    },
+    {
+      "id": "margarethe",
+      "nome": "Margarethe Wolf",
+      "sexo": "F",
+      "nascimento": 1855,
+      "morte": 1925,
+      "origem": "de",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record"
+    },
+    {
+      "id": "domenico",
+      "nome": "Domenico Zanella",
+      "sexo": "M",
+      "nascimento": 1850,
+      "morte": 1912,
+      "origem": "it",
+      "pai": "battista",
+      "mae": "rosa-marcon",
+      "resumo": "Brought the family from Treviso in 1888.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record"
+    },
+    {
+      "id": "giovanna",
+      "nome": "Giovanna Pase",
+      "sexo": "F",
+      "nascimento": 1855,
+      "morte": 1920,
+      "origem": "it",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record"
+    },
+    {
+      "id": "francisco",
+      "nome": "Francisco Moreira",
+      "sexo": "M",
+      "nascimento": 1840,
+      "morte": 1900,
+      "origem": "pt",
+      "pai": "antonio-pt",
+      "mae": "joana",
+      "resumo": "A fisherman, like his son.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record"
+    },
+    {
+      "id": "maria-carmo",
+      "nome": "Maria do Carmo Lopes",
+      "sexo": "F",
+      "nascimento": 1845,
+      "morte": 1910,
+      "origem": "pt",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record"
+    },
+    {
+      "id": "boutros",
+      "nome": "Boutros Haddad",
+      "sexo": "M",
+      "nascimento": 1860,
+      "morte": 1925,
+      "origem": "lb",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Only in shared online trees"
+    },
+    {
+      "id": "hana",
+      "nome": "Hana Azar",
+      "sexo": "F",
+      "nascimento": 1865,
+      "morte": 1930,
+      "origem": "lb",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Only in shared online trees"
+    },
+    {
+      "id": "georg",
+      "nome": "Georg Bauer",
+      "sexo": "M",
+      "nascimento": 1822,
+      "morte": 1880,
+      "origem": "de",
+      "pai": "johann-adam",
+      "mae": "christina",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record"
+    },
+    {
+      "id": "anna-roth",
+      "nome": "Anna Maria Roth",
+      "sexo": "F",
+      "nascimento": 1825,
+      "morte": 1888,
+      "origem": "de",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record"
+    },
+    {
+      "id": "peter-schafer",
+      "nome": "Peter Schäfer",
+      "sexo": "M",
+      "nascimento": 1820,
+      "morte": 1871,
+      "origem": "de",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Only in shared online trees"
+    },
+    {
+      "id": "elisabeth",
+      "nome": "Elisabeth Kunz",
+      "sexo": "F",
+      "nascimento": 1824,
+      "morte": 1890,
+      "origem": "de",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Only in shared online trees"
+    },
+    {
+      "id": "battista",
+      "nome": "Battista Zanella",
+      "sexo": "M",
+      "nascimento": 1820,
+      "morte": 1880,
+      "origem": "it",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Approximate date"
+    },
+    {
+      "id": "rosa-marcon",
+      "nome": "Rosa Marcon",
+      "sexo": "F",
+      "nascimento": 1825,
+      "morte": 1890,
+      "origem": "it",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Approximate date"
+    },
+    {
+      "id": "antonio-pt",
+      "nome": "António Moreira",
+      "sexo": "M",
+      "nascimento": 1810,
+      "morte": 1870,
+      "origem": "pt",
+      "pai": "jose-pt",
+      "mae": "rita",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record"
+    },
+    {
+      "id": "joana",
+      "nome": "Joana Fernandes",
+      "sexo": "F",
+      "nascimento": 1815,
+      "morte": 1880,
+      "origem": "pt",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Confirmed in a record"
+    },
+    {
+      "id": "johann-adam",
+      "nome": "Johann Adam Bauer",
+      "sexo": "M",
+      "nascimento": 1790,
+      "morte": 1850,
+      "origem": "de",
+      "resumo": "The oldest Bauer found so far.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Only in shared online trees"
+    },
+    {
+      "id": "christina",
+      "nome": "Christina Lang",
+      "sexo": "F",
+      "nascimento": 1795,
+      "morte": 1860,
+      "origem": "de",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Only in shared online trees"
+    },
+    {
+      "id": "jose-pt",
+      "nome": "José Moreira",
+      "sexo": "M",
+      "nascimento": 1780,
+      "morte": 1840,
+      "origem": "pt",
+      "resumo": "The oldest Moreira found so far.",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Approximate date"
+    },
+    {
+      "id": "rita",
+      "nome": "Rita Gomes",
+      "sexo": "F",
+      "nascimento": 1785,
+      "morte": 1850,
+      "origem": "pt",
+      "fonte": "Made-up example for the demo.",
+      "selo": "Approximate date"
+    }
+  ],
+  "linhaDoTempo": {
+    "titulo": "How they got here",
+    "texto": "This family is made up: it shows how the tree works. Replace it with your own familia.json.",
+    "itens": [
+      {
+        "ano": "1874",
+        "titulo": "The Schäfers",
+        "texto": "Johann Schäfer lands in southern Brazil and helps found the German colony school."
+      },
+      {
+        "ano": "1888",
+        "titulo": "The Zanellas",
+        "texto": "Domenico Zanella arrives from Treviso with his wife and son Angelo and gets a plot in the hills."
+      },
+      {
+        "ano": "1898",
+        "titulo": "The Bauers",
+        "texto": "August Bauer, 20, leaves Hesse to work on the railway."
+      },
+      {
+        "ano": "1925",
+        "titulo": "The Moreiras",
+        "texto": "Joaquim Moreira leaves Viana do Castelo and lands in Rio Grande with a wooden suitcase."
+      },
+      {
+        "ano": "1947",
+        "titulo": "The Haddads",
+        "texto": "Elias Haddad arrives from Zahlé and opens a fabric shop in Pelotas."
+      }
+    ]
+  },
+  "notas": {
+    "titulo": "Open questions",
+    "itens": [
+      {
+        "titulo": "Luise Hartmann's parents",
+        "texto": "They are not in the marriage record. The baptism record is next."
+      },
+      {
+        "titulo": "Where Teresa was born",
+        "texto": "The family says on the ship; the record says Genoa."
+      }
+    ]
+  },
+  "fontes": {
+    "titulo": "Where to research",
+    "itens": [
+      {
+        "titulo": "FamilySearch — free records and shared tree",
+        "url": "https://www.familysearch.org/"
+      },
+      {
+        "titulo": "Geneanet — trees and records, strong for European families",
+        "url": "https://www.geneanet.org/"
+      },
+      {
+        "titulo": "The GEDCOM format, to import your tree",
+        "url": "https://gedcom.io/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300">
+  <!-- Ilustração da família de exemplo: passagem de navio inventada -->
+  <rect width="640" height="300" fill="#efe3c8"/>
+  <rect x="14" y="14" width="612" height="272" fill="none" stroke="#7a5a3a" stroke-width="3" stroke-dasharray="2 6"/>
+  <rect x="470" y="14" width="156" height="272" fill="#e6d6b4"/>
+  <line x1="470" y1="14" x2="470" y2="286" stroke="#7a5a3a" stroke-width="2" stroke-dasharray="6 6"/>
+  <g font-family="Georgia, serif" fill="#4a3826">
+    <text x="40" y="62" font-size="30" font-weight="bold" letter-spacing="2">COMPANHIA DE NAVEGAÇÃO</text>
+    <text x="40" y="96" font-size="18" letter-spacing="1">BILHETE DE PASSAGEM · 3.ª CLASSE</text>
+    <text x="40" y="150" font-size="20">De: Leixões</text>
+    <text x="40" y="182" font-size="20">Para: Rio Grande</text>
+    <text x="40" y="214" font-size="20">Passageiro: Joaquim Moreira</text>
+    <text x="40" y="258" font-size="15" font-style="italic">Ilustração da família de exemplo</text>
+    <text x="548" y="80" font-size="16" text-anchor="middle">N.º</text>
+    <text x="548" y="112" font-size="26" text-anchor="middle" font-weight="bold">0417</text>
+    <text x="548" y="180" font-size="16" text-anchor="middle">Março</text>
+    <text x="548" y="210" font-size="26" text-anchor="middle" font-weight="bold">1925</text>
+  </g>
+  <circle cx="400" cy="200" r="46" fill="none" stroke="#a5402c" stroke-width="4" opacity=".7"/>
+  <text x="400" y="207" font-family="Georgia, serif" font-size="18" fill="#a5402c" text-anchor="middle" opacity=".8">PAGO</text>
+</svg>

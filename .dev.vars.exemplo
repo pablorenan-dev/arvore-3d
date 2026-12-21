@@ -1,0 +1,5 @@
+# Só precisa disto se quiser testar a senha no seu PC com "npx wrangler dev".
+# Copie para .dev.vars (ele não vai para o GitHub, está no .gitignore).
+# Sem SENHA, a árvore abre direto, sem login.
+SENHA=troque-por-uma-senha-de-teste
+SEGREDO=troque-por-um-texto-aleatorio-bem-comprido
